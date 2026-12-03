@@ -1,0 +1,10 @@
+[package]
+name = "task-supervisor"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow.workspace = true
+task.workspace = true
+app-context.workspace = true
+tokio.workspace = true

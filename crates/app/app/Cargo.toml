@@ -1,0 +1,13 @@
+[package]
+name = "app"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ratatui.workspace = true
+anyhow.workspace = true
+crossterm.workspace = true
+task.workspace = true
+task-supervisor.workspace = true
+app-message.workspace = true
+app-context.workspace = true

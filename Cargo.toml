@@ -1,0 +1,35 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/app/app",
+    "crates/app/context",
+    "crates/app/error",
+    "crates/app/message",
+    "crates/clever-ducky",
+    "crates/server/core",
+    "crates/tasks/supervisor",
+    "crates/tasks/task",
+    "crates/ui/core",
+    "crates/app/loop"
+]
+
+
+[workspace.dependencies]
+app = { path = "crates/app/app" }
+app-loop = { path = "crates/app/loop" }
+app-error = { path = "crates/app/error" }
+app-message = { path = "crates/app/message" }
+app-context = { path = "crates/app/context" }
+common = { path = "crates/loop" }
+server-core = { path = "crates/server/core" }
+task = { path = "crates/tasks/task" }
+task-supervisor = { path = "crates/tasks/supervisor" }
+
+smallvec = "1.16"
+ratatui = "0.30"
+anyhow = "1.0"
+crossterm = "0.29"
+crossbeam-channel = "0.5"
+parking_lot = "0.13"
+thiserror = "2.0"
+tokio = { version = "1.54", features = ["rt", "macros", "rt-multi-thread"] }

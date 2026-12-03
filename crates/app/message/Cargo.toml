@@ -1,0 +1,10 @@
+[package]
+name = "app-message"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+task.workspace = true
+app-error.workspace = true
+tokio.workspace = true
+crossbeam-channel.workspace = true
